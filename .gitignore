@@ -1,0 +1,34 @@
+# MATLAB generated files
+*.asv
+*.m~
+*.mex*
+*.slxc
+*.autosave
+codegen/
+slprj/
+
+# MATLAB toolbox build artifacts
+*.mlappinstall
+*.mltbx
+
+# MATLAB data and figures generated during experiments
+*.mat
+*.fig
+
+# Office temporary/lock files
+~$*.docx
+~$*.doc
+~$*.xlsx
+~$*.pptx
+
+# Windows and editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+*.temp
+*.bak
+
+# IDE/editor folders
+.vscode/
+.idea/
